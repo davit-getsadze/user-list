@@ -1,0 +1,59 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+body {
+  display: flex;
+  justify-content: center;
+  font-family: Arial, sans-serif;
+  background: #BF092F;
+  margin: 0;
+  padding: 20px;
+}
+
+
+header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.user-card {
+  display: grid;
+  justify-self: right;
+  background: #132440;
+  padding: 15px;
+  margin: 10px auto;
+  width: 325px;
+  border-radius: 10px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+
+button {
+  margin-top: 10px;
+  padding: 6px 12px;
+  border: none;
+  background: #16476A;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+
+.post-list {
+  margin-top: 10px;
+  text-align: left;
+}
+
+
+.post-item {
+  background: #2F5755;
+  margin: 8px 0;
+  padding: 10px;
+  border-radius: 5px;
+}
